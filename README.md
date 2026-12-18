@@ -28,6 +28,7 @@
 
 ## 📌 Projetos em destaque   
 - 🎓 **[Pesquisa Aplicada e Portfólio Acadêmico](https://github.com/anapaula-carmelita/academic-portfolio)** — Engenharia de Prompts, Inteligência Artificial na educação e investigações conceituais  
+- 📚 **[Maratonas de Leitura Técnica](https://github.com/anapaula-carmelita/maratonas)** — Desafios práticos em Python, testes com `unittest` (começando por *Arquitetura Limpa*)  
 - 📂 **Estudos** — CS50 (Privado) e [Repositório de estudos em Python e C](https://github.com/anapaula-carmelita/Estudos)  
 - 🌸 **[Missionária Carmelitana](https://github.com/anapaula-carmelita/missionariacarmelitana)** — Evangelização digital e espiritualidade
 
